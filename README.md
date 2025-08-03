@@ -1,6 +1,6 @@
 # COD Form Application
 
-تطبيق نموذج طلب احترافي متعدد اللغات مع دعم Shopify و Google Sheets.
+تطبيق نموذج طلب احترافي متعدد اللغات مع دعم Shopify و Google Sheets. تم تحديثه للنشر على Vercel.
 
 ## المميزات
 
