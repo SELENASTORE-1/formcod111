@@ -1,0 +1,40 @@
+{
+  "app": {
+    "title": "Formulaire de Commande COD",
+    "subtitle": "Complétez le formulaire ci-dessous pour passer votre commande"
+  },
+  "form": {
+    "personalInfo": "Informations Personnelles",
+    "name": "Nom Complet",
+    "phone": "Numéro de Téléphone",
+    "address": "Adresse",
+    "city": "Ville",
+    "country": "Pays",
+    "productSelection": "Sélection de Produit",
+    "quantity": "Quantité",
+    "notes": "Notes Supplémentaires (Optionnel)",
+    "submit": "Soumettre la Commande",
+    "submitting": "Soumission en cours...",
+    "success": "Votre commande a été soumise avec succès!",
+    "successMessage": "Nous vous contacterons bientôt pour confirmer votre commande. Merci!",
+    "backToForm": "Retour au Formulaire",
+    "errors": {
+      "required": "Ce champ est obligatoire",
+      "invalidPhone": "Numéro de téléphone invalide",
+      "minLength": "Doit contenir au moins {{min}} caractères",
+      "maxLength": "Ne doit pas dépasser {{max}} caractères",
+      "selectProduct": "Veuillez sélectionner un produit",
+      "minQuantity": "La quantité doit être au moins {{min}}",
+      "maxQuantity": "La quantité ne doit pas dépasser {{max}}"
+    }
+  },
+  "products": {
+    "title": "Produits Disponibles",
+    "price": "Prix: {{price}}"
+  },
+  "languages": {
+    "ar": "Arabe",
+    "en": "Anglais",
+    "fr": "Français"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "framework": "vite",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "routes": [
+    { "handle": "filesystem" },
+    { "src": "/(.*)", "dest": "/index.html" }
+  ],
+  "env": {
+    "VITE_SHOPIFY_WEBHOOK_URL": "@vite_shopify_webhook_url",
+    "VITE_GOOGLE_SHEETS_URL": "@vite_google_sheets_url",
+    "VITE_DEFAULT_LANGUAGE": "@vite_default_language"
+  }
+}

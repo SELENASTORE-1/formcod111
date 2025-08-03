@@ -1,0 +1,40 @@
+{
+  "app": {
+    "title": "COD Order Form",
+    "subtitle": "Complete the form below to place your order"
+  },
+  "form": {
+    "personalInfo": "Personal Information",
+    "name": "Full Name",
+    "phone": "Phone Number",
+    "address": "Address",
+    "city": "City",
+    "country": "Country",
+    "productSelection": "Product Selection",
+    "quantity": "Quantity",
+    "notes": "Additional Notes (Optional)",
+    "submit": "Submit Order",
+    "submitting": "Submitting...",
+    "success": "Your order has been submitted successfully!",
+    "successMessage": "We will contact you soon to confirm your order. Thank you!",
+    "backToForm": "Back to Form",
+    "errors": {
+      "required": "This field is required",
+      "invalidPhone": "Invalid phone number",
+      "minLength": "Must be at least {{min}} characters",
+      "maxLength": "Must not exceed {{max}} characters",
+      "selectProduct": "Please select a product",
+      "minQuantity": "Quantity must be at least {{min}}",
+      "maxQuantity": "Quantity must not exceed {{max}}"
+    }
+  },
+  "products": {
+    "title": "Available Products",
+    "price": "Price: {{price}}"
+  },
+  "languages": {
+    "ar": "Arabic",
+    "en": "English",
+    "fr": "French"
+  }
+}
